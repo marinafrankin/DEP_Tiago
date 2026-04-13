@@ -1,0 +1,8 @@
+[
+    { "nome": "Ana", "idade": 24, "email": "ana@email.com", "compras":
+   [120, 85], "vip": true },
+    { "nome": "Pedro", "idade": 40, "email": "pedro@email.com",
+   "compras": [300, 100], "vip": false },
+    { "nome": "João", "idade": 35, "email": "joao@email.com", "compras":
+   [], "vip": false }
+]

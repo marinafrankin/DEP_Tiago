@@ -1,0 +1,11 @@
+[
+    { "titulo": "Oppenheimer", "ano": 2023, "genero": ["Drama",
+   "Histórico"], "avaliacao": 8.9, "diretor": "Christopher Nolan",
+   "duracao": 180, "premiado": true },
+    { "titulo": "A Origem", "ano": 2010, "genero": ["Ação", "Ficção"],
+   "avaliacao": 8.8, "diretor": "Christopher Nolan", "duracao": 148,
+   "premiado": false },
+    { "titulo": "Matrix", "ano": 1999, "genero": ["Ação", "Ficção"],
+   "avaliacao": 8.7, "diretor": "Wachowski", "duracao": 136, "premiado":
+   true }
+]
